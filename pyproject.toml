@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xyops-wrapper-starter"
+version = "0.1.0"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = ["google-auth>=2.38,<3", "pydantic>=2.10,<3", "requests>=2.32.4,<3"]
+
+[tool.setuptools]
+py-modules = ["xyops", "xyops_api", "xyops_schedule"]
+packages = ["xyops_poc"]
